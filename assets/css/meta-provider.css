@@ -1,0 +1,25 @@
+/* Selo da Hero: cantos na mesma linha dos botões */
+.provider-tag { display: inline-flex; align-items: baseline; gap: 0.6rem; margin-bottom: 1.75rem; padding: 0.5rem 0.9rem; border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 10px; background: rgba(10, 10, 10, 0.55); color: #fff; font-family: "Instrument Sans", sans-serif; font-size: 0.9375rem; font-weight: 500; line-height: 1.4; text-decoration: none; transition: border-color 0.2s ease; animation: provider-tag-in 0.8s ease both; }
+/* Letras do logo na mesma altura e na mesma linha de base do texto */
+.provider-tag img { width: 3.65em; height: auto; }
+.provider-tag:hover { border-color: #d1e712; }
+.provider-tag:focus-visible { outline: 2px solid #d1e712; outline-offset: 3px; }
+@keyframes provider-tag-in { from { opacity: 0; transform: translateY(20px); } }
+
+/* Seção dedicada */
+.meta-provider { padding: 5rem 0 1rem; scroll-margin-top: 5rem; }
+.meta-provider__panel { padding: 4.5rem 2rem; border-radius: 16px; background: linear-gradient(135deg, #10110c 0%, #1c200d 45%, #485314 100%); text-align: center; }
+.meta-provider__symbol { display: inline-block; width: 1.15em; height: auto; margin: 0 0.12em; vertical-align: -0.02em; }
+.meta-provider__break { display: none; }
+.meta-provider__text { max-width: 30rem; margin: 1.5rem auto 0; }
+.meta-provider__button { display: inline-block; margin-top: 2rem; color: #000; font-weight: 500; }
+.meta-provider__note { margin: 0.75rem 0 0; }
+
+@media (max-width: 767px) {
+  .provider-tag { margin-bottom: 1.25rem; font-size: 0.875rem; }
+  .meta-provider { padding: 3rem 0 0; }
+  .meta-provider__panel { padding: 3.5rem 1.25rem; }
+  .meta-provider__break { display: inline; }
+}
+@media (prefers-reduced-motion: reduce) { .provider-tag { animation: none; } }
+@media (max-width: 359px) { .meta-provider .heading-style-h2 { font-size: 1.875rem; } }

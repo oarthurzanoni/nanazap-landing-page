@@ -107,6 +107,13 @@
 <script src="./assets/js/site-branding.js" defer></script>
 <link rel="icon" type="image/svg+xml" href="./favicon.svg"><link rel="apple-touch-icon" href="./logo192.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Nanazap — Envios no WhatsApp de forma simples, com a API oficial."><meta name="twitter:image" content="https://nanazap.com/assets/images/og-image.jpg?v=20261102c">
+<link rel="stylesheet" href="./assets/css/meta-provider.css">
+<link rel="stylesheet" href="./assets/css/donations.css">
+<script src="./assets/js/donations.js" defer></script>
+<script src="./assets/js/photo-cropper.js" defer></script>
+<script src="./assets/js/confetti.js" defer></script>
+<script src="./assets/js/donation-card.js" defer></script>
+<script src="./assets/js/donation-checkout.js" defer></script>
 </head>
   <body>
     <div class="page-wrapper">
@@ -476,6 +483,7 @@
                 <div class="hero_component">
                   <div class="text-align-center">
                     <div class="max-width-large align-center">
+                      <a href="#meta-provider" class="provider-tag"><img src="./assets/vectors/meta-logo-white.svg" alt="Meta" width="60" height="12">Technology Provider</a>
                       <h1
                         data-w-id="ddc84931-0451-c924-cedd-d2d6d869c506"
                         style="
@@ -564,7 +572,7 @@
                           </form>
                           <div class="text-align-center">
                             <p class="text-size-tiny">
-                              Três planos mensais para acompanhar o ritmo do seu negócio.
+                              500 disparos grátis todo mês. Sem mensalidade.
                             </p>
                           </div>
                           <div class="form_message-success-wrapper w-form-done" style="display:none">
@@ -724,6 +732,20 @@
 
 
 
+        <!-- Meta Technology Provider. O uso do logo da Meta depende de aprovação dela. -->
+        <section id="meta-provider" class="meta-provider" aria-labelledby="meta-provider-title">
+          <div class="padding-global">
+            <div class="container-medium">
+              <div class="meta-provider__panel">
+                <h2 id="meta-provider-title" class="heading-style-h2 text-color-white">Somos Meta&nbsp;<img class="meta-provider__symbol" src="./assets/vectors/meta-symbol.svg" alt="" width="60" height="40"> <br class="meta-provider__break">Technology<br>Provider</h2>
+                <p class="meta-provider__text text-size-medium">A Meta analisou e aprovou o acesso do Nanazap à API oficial do WhatsApp. É por ela que seu número se conecta e suas campanhas são enviadas.</p>
+                <a href="https://app.nanazap.com/signup" class="button meta-provider__button">Criar conta grátis</a>
+                <p class="meta-provider__note text-size-tiny">500 disparos grátis todo mês</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
         <!-- 6. Preços -->
         <section id="pricing" class="section_pricing">
           <div class="padding-global">
@@ -735,175 +757,372 @@
                     <div class="spacer-xsmall"></div>
                     <div class="max-width-medium align-center">
                       <h2 class="heading-style-h2">
-                        Escolha o plano
-                        <span class="text-color-white">ideal pra você.</span>
+                        <span class="text-color-white">Quanto custa?</span><br />
+                        Comece sem pagar nada.
                       </h2>
                     </div>
                     <div class="spacer-small"></div>
                     <div class="max-width-medium align-center">
                       <p class="text-size-medium">
-                        Básico, Essencial ou Pro: escolha a franquia de envios para o seu negócio.
-                        <span class="text-color-white">Sem fidelidade, cancele quando quiser.</span>
+                        O Nanazap não tem mensalidade. <a href="#doacoes" class="pricing_link">Doações</a> e compras de limite extra mantêm tudo no ar.
                       </p>
                     </div>
                   </div>
                 </div>
-                <div class="spacer-large"></div>
-                <div class="pricing_grid"><div class="pricing_card">
-                    <div class="pricing_card-header"><h3 class="pricing_plan-name">Básico</h3><p class="pricing_plan-desc">Para começar com campanhas oficiais</p></div>
-                    <div class="pricing_price-wrap"><span class="pricing_price">R$29<span class="pricing_price-cents">,90</span></span><span class="pricing_price-period">/mês</span></div>
-                    <ul class="pricing_features"><li class="pricing_feature-item"><svg class="pricing_check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d1e712" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Até 100 destinatários por campanha</li><li class="pricing_feature-item"><svg class="pricing_check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d1e712" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>300 envios por período mensal pago</li><li class="pricing_feature-item"><svg class="pricing_check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d1e712" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Templates com texto, imagem, vídeo ou PDF</li><li class="pricing_feature-item"><svg class="pricing_check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d1e712" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Contatos organizados por etiquetas</li></ul>
-                    <a href="https://app.nanazap.com/signup?redirect=/subscriptions" class="pricing_cta-button is-outline">Escolher Básico</a>
-                  </div><div class="pricing_card">
-                    <div class="pricing_card-header"><h3 class="pricing_plan-name">Essencial</h3><p class="pricing_plan-desc">Para uma comunicação mais frequente</p></div>
-                    <div class="pricing_price-wrap"><span class="pricing_price">R$59<span class="pricing_price-cents">,90</span></span><span class="pricing_price-period">/mês</span></div>
-                    <ul class="pricing_features"><li class="pricing_feature-item"><svg class="pricing_check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d1e712" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Até 500 destinatários por campanha</li><li class="pricing_feature-item"><svg class="pricing_check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d1e712" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>1.500 envios por período mensal pago</li><li class="pricing_feature-item"><svg class="pricing_check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d1e712" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Templates com texto, imagem, vídeo ou PDF</li><li class="pricing_feature-item"><svg class="pricing_check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d1e712" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Contatos organizados por etiquetas</li></ul>
-                    <a href="https://app.nanazap.com/signup?redirect=/subscriptions" class="pricing_cta-button is-outline">Escolher Essencial</a>
-                  </div><div class="pricing_card is-highlighted">
-                    <div class="pricing_card-header"><h3 class="pricing_plan-name">Pro</h3><p class="pricing_plan-desc">Para ampliar suas campanhas</p></div>
-                    <div class="pricing_price-wrap"><span class="pricing_price">R$99<span class="pricing_price-cents">,90</span></span><span class="pricing_price-period">/mês</span></div>
-                    <ul class="pricing_features"><li class="pricing_feature-item"><svg class="pricing_check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d1e712" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Até 1.000 destinatários por campanha</li><li class="pricing_feature-item"><svg class="pricing_check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d1e712" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>5.000 envios por período mensal pago</li><li class="pricing_feature-item"><svg class="pricing_check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d1e712" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Templates com texto, imagem, vídeo ou PDF</li><li class="pricing_feature-item"><svg class="pricing_check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d1e712" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Contatos organizados por etiquetas</li></ul>
-                    <a href="https://app.nanazap.com/signup?redirect=/subscriptions" class="pricing_cta-button">Escolher Pro</a>
-                  </div></div>
-                <div class="spacer-small"></div>
-                <div class="text-align-center"><p class="text-size-small">As tarifas da Meta pelo uso do WhatsApp são cobradas separadamente do plano Nanazap. Cada mensagem enviada a um contato utiliza um envio da franquia. Os envios seguem os limites, a aprovação de templates e as regras da Meta; a entrega depende da disponibilidade do destinatário.</p></div>
+                <div class="spacer-xlarge"></div>
+
+                <div class="pricing_list">
+                  <div class="pricing_item is-1">
+                    <h3 class="heading-style-h5">Toda conta é grátis<br />e renova todo mês</h3>
+                    <div class="pricing_card">
+                      <p class="pricing_free-amount">500</p>
+                      <p class="pricing_free-label">disparos grátis por mês</p>
+                      <ul class="pricing_features">
+                        <li>Até 1.000 contatos por campanha</li>
+                        <li>Até 4 números de WhatsApp</li>
+                        <li>Texto, imagem, vídeo ou PDF</li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <div class="pricing_item is-2">
+                    <h3 class="heading-style-h5">Precisa de mais?<br />Aumente seu limite</h3>
+                    <div class="pricing_card">
+                      <p class="pricing_card-title">Mais disparos por mês</p>
+                      <ul class="pricing_packs">
+                        <li>
+                          <a class="pricing_pack" href="https://app.nanazap.com/signup?redirect=/disparos">
+                            <span class="pricing_pack-amount">+1.000</span>
+                            <span class="pricing_pack-price">R$ 49,90</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="pricing_pack" href="https://app.nanazap.com/signup?redirect=/disparos">
+                            <span class="pricing_pack-amount">+2.500</span>
+                            <span class="pricing_pack-price">R$ 99,90</span>
+                          </a>
+                        </li>
+                        <li>
+                          <a class="pricing_pack" href="https://app.nanazap.com/signup?redirect=/disparos">
+                            <span class="pricing_pack-amount">+5.000</span>
+                            <span class="pricing_pack-price">R$ 169,90</span>
+                          </a>
+                        </li>
+                      </ul>
+                      <p class="pricing_text">Pague uma vez, por Pix ou cartão. O limite maior renova todo mês.</p>
+                    </div>
+                  </div>
+
+                  <div class="pricing_item is-3">
+                    <h3 class="heading-style-h5">As tarifas da Meta<br />são pagas direto a ela</h3>
+                    <div class="pricing_card">
+                      <p class="pricing_card-title">Cobradas pela Meta</p>
+                      <ul class="pricing_rates">
+                        <li>Marketing</li>
+                        <li>Utilidade</li>
+                        <li>Autenticação</li>
+                      </ul>
+                      <p class="pricing_text">
+                        O valor muda conforme o tipo de mensagem e o país.
+                        <a href="https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing" target="_blank" rel="noopener" class="pricing_link">Ver tarifas</a>
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="pricing_footer">
+                  <a href="https://app.nanazap.com/signup" class="button w-button" style="color: #000">Criar conta grátis</a>
+                  <p class="text-size-tiny">
+                    Cada mensagem enviada a um contato usa um disparo. Os envios seguem os limites, a aprovação de templates e as regras da Meta; a entrega depende da disponibilidade do destinatário.
+                  </p>
+                </div>
               </div>
             </div>
           </div>
         </section>
 
         <style>
-          .section_pricing {
-            background-color: #1a1a1a;
+          .pricing_link {
+            color: #fff;
+            text-decoration: underline;
+            text-underline-offset: 3px;
           }
-          .pricing_grid {
+          .pricing_list {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            gap: 1.5rem;
+            gap: 1rem;
           }
-          @media screen and (max-width: 767px) {
-            .pricing_grid {
-              grid-template-columns: 1fr;
-              max-width: 400px;
-              margin: 0 auto;
-            }
+          .pricing_item {
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+            text-align: center;
+          }
+          .pricing_item.is-1 {
+            transform: rotate(-3deg);
+          }
+          .pricing_item.is-2 {
+            transform: translateY(26px) rotate(1deg);
+          }
+          .pricing_item.is-3 {
+            transform: rotate(3deg);
           }
           .pricing_card {
-            position: relative;
-            background: #252525;
-            border: 1px solid rgba(255,255,255,0.08);
+            display: flex;
+            flex: 1;
+            flex-direction: column;
+            padding: 1.25rem;
+            background: #232323;
+            border: 1px solid #363636;
             border-radius: 16px;
-            padding: 2rem 1.5rem;
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
+            text-align: left;
           }
-          .pricing_card.is-highlighted {
-            border-color: #d1e712;
-            box-shadow: 0 0 40px rgba(209,231,18,0.08);
+          .pricing_card ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
           }
-          .pricing_badge {
-            position: absolute;
-            top: -12px;
-            left: 50%;
-            transform: translateX(-50%);
-            background: #d1e712;
-            color: #000;
-            font-family: 'Instrument Sans', sans-serif;
-            font-size: 0.75rem;
-            font-weight: 600;
-            padding: 0.25rem 0.85rem;
-            border-radius: 100px;
-            white-space: nowrap;
-          }
-          .pricing_card-header {
-            display: flex;
-            flex-direction: column;
-            gap: 0.25rem;
-          }
-          .pricing_icon-wrap {
+          .pricing_free-amount {
+            margin: 0;
             color: #d1e712;
-            margin-bottom: 0.25rem;
-          }
-          .pricing_plan-name {
             font-family: 'Instrument Sans', sans-serif;
-            font-size: 1.25rem;
+            font-size: 5rem;
             font-weight: 600;
+            line-height: 1;
+            letter-spacing: -0.04em;
+          }
+          .pricing_free-label,
+          .pricing_card-title {
+            margin: 0;
             color: #fff;
-            margin: 0;
+            font-weight: 600;
           }
-          .pricing_plan-desc {
-            font-family: 'Inter', sans-serif;
-            font-size: 0.85rem;
-            color: rgba(255,255,255,0.45);
-            margin: 0;
+          .pricing_card .pricing_features {
+            margin-top: auto;
+            padding-top: 1.25rem;
           }
-          .pricing_price-wrap {
+          .pricing_features li {
+            padding: 0.4rem 0;
+            color: rgba(255, 255, 255, 0.65);
+            font-size: 0.875rem;
+          }
+          .pricing_packs li {
+            padding: 0;
+          }
+          .pricing_packs li + li {
+            margin-top: 0.5rem;
+          }
+          /* Mesmo balão de mensagem do passo 2 de "Como funciona?" */
+          .pricing_pack {
             display: flex;
             align-items: baseline;
-            gap: 0.25rem;
-          }
-          .pricing_price {
-            font-family: 'Instrument Sans', sans-serif;
-            font-size: 2.5rem;
-            font-weight: 700;
-            color: #fff;
-            line-height: 1;
-          }
-          .pricing_price-cents {
-            font-size: 1.5rem;
-          }
-          .pricing_price-period {
-            font-family: 'Inter', sans-serif;
-            font-size: 0.9rem;
-            color: rgba(255,255,255,0.45);
-          }
-          .pricing_features {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-            display: flex;
-            flex-direction: column;
-            gap: 0.75rem;
-            flex-grow: 1;
-          }
-          .pricing_feature-item {
-            font-family: 'Inter', sans-serif;
-            font-size: 0.875rem;
-            color: rgba(255,255,255,0.65);
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-          }
-          .pricing_check {
-            flex-shrink: 0;
-          }
-          .pricing_cta-button {
-            display: block;
-            text-align: center;
-            padding: 0.75rem 1.5rem;
-            border-radius: 100px;
-            font-family: 'Instrument Sans', sans-serif;
-            font-size: 0.9rem;
-            font-weight: 600;
-            text-decoration: none;
+            justify-content: space-between;
+            padding: 0.75rem 1rem;
             background: #d1e712;
+            border-radius: 10px 10px 0 10px;
             color: #000;
-            transition: opacity 0.2s ease;
+            text-decoration: none;
+            transition: background-color 0.2s ease;
           }
-          .pricing_cta-button:hover {
-            opacity: 0.85;
+          .pricing_pack:hover,
+          .pricing_pack:focus-visible {
+            background: #fff;
           }
-          .pricing_cta-button.is-outline {
-            background: transparent;
+          .pricing_pack-amount {
+            font-family: 'Instrument Sans', sans-serif;
+            font-size: 1.375rem;
+            font-weight: 600;
+          }
+          .pricing_pack-price {
+            font-size: 0.9375rem;
+            font-weight: 600;
+          }
+          .pricing_card .pricing_packs,
+          .pricing_card .pricing_rates {
+            margin-top: 1rem;
+          }
+          .pricing_rates li {
+            padding: 0.6rem 0.875rem;
+            background: #393939;
+            border: 1px solid #434343;
+            border-radius: 8px;
             color: #fff;
-            border: 1px solid rgba(255,255,255,0.15);
+            font-size: 0.875rem;
           }
-          .pricing_cta-button.is-outline:hover {
-            border-color: rgba(255,255,255,0.3);
-            opacity: 1;
+          .pricing_rates li + li {
+            margin-top: 0.5rem;
+          }
+          .pricing_text {
+            margin: 0;
+            margin-top: auto;
+            padding-top: 1.25rem;
+            color: rgba(255, 255, 255, 0.65);
+            font-size: 0.875rem;
+            line-height: 1.5;
+          }
+          .pricing_footer {
+            max-width: 36rem;
+            margin: 6rem auto 0;
+            text-align: center;
+          }
+          .pricing_footer p {
+            margin: 1.5rem 0 0;
+          }
+          @media screen and (max-width: 767px) {
+            .pricing_list {
+              grid-template-columns: 1fr;
+              gap: 3rem;
+            }
+            .pricing_item.is-1,
+            .pricing_item.is-2,
+            .pricing_item.is-3 {
+              transform: none;
+            }
+            .pricing_footer {
+              margin-top: 3rem;
+            }
           }
         </style>
+        <!-- Doações e mural de doadores -->
+        <section id="doacoes" class="donations" data-api="https://api.nanazap.com" aria-labelledby="donations-title">
+          <div class="padding-global">
+            <div class="container-medium">
+              <div class="text-align-center">
+                <div class="text-style-tagline">Doações</div>
+                <div class="spacer-xsmall"></div>
+                <h2 id="donations-title" class="heading-style-h2">Ajude a manter<br><span class="text-color-white">o Nanazap de pé.</span></h2>
+                <div class="spacer-small"></div>
+                <div class="max-width-medium align-center">
+                  <p class="text-size-medium">Doe a partir de R$ 5, por Pix ou cartão. <span class="text-color-white">Se quiser, seu nome e sua foto aparecem aqui no site, como agradecimento.</span></p>
+                </div>
+                <!-- Sem JavaScript, o formulário leva para a página de doação do app -->
+                <form id="donation-start" action="https://app.nanazap.com/doar" method="GET">
+                  <fieldset class="donations__form" aria-label="Valor da doação">
+                    <label class="donations__option"><input type="radio" name="valor" value="1000"><span>R$ 10</span></label>
+                    <label class="donations__option"><input type="radio" name="valor" value="2500" checked><span>R$ 25</span></label>
+                    <label class="donations__option"><input type="radio" name="valor" value="5000"><span>R$ 50</span></label>
+                    <label class="donations__option"><input type="radio" name="valor" value="10000"><span>R$ 100</span></label>
+                    <button type="submit" class="donations__submit">Doar</button>
+                  </fieldset>
+                </form>
+              </div>
+            </div>
+          </div>
+          <div class="donor-wall" hidden>
+            <h3 class="donor-wall__title">Quem mantém o Nanazap de pé</h3>
+            <div class="donor-wall__rows"></div>
+          </div>
+        </section>
+
+        <dialog id="donation-dialog" class="checkout" aria-labelledby="checkout-title">
+          <div class="checkout__header">
+            <h2 id="checkout-title" class="checkout__title">Fazer uma doação</h2>
+            <button type="button" class="checkout__close" data-close aria-label="Fechar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+          </div>
+
+          <form class="checkout__step" data-step="form" novalidate>
+            <label class="checkout__field">Valor<input name="amount" inputmode="decimal" autocomplete="off" required></label>
+
+            <p class="checkout__account" data-when="signed-in" hidden><img data-account-photo alt="" hidden><span>Doando como <strong data-account-name></strong></span></p>
+
+            <div class="checkout__photo" data-when="sign-up signed-in" data-photo-field>
+              <span class="checkout__photo-preview" data-photo-preview aria-hidden="true"></span>
+              <label class="checkout__photo-button"><span data-photo-label>Escolher foto</span><input type="file" name="photo" accept="image/*"></label>
+              <span class="checkout__hint">Opcional. Aparece no mural de doadores.</span>
+            </div>
+            <div class="checkout__row" data-when="sign-up">
+              <label class="checkout__field">Nome<input name="firstName" autocomplete="given-name" maxlength="40" required></label>
+              <label class="checkout__field">Sobrenome<input name="lastName" autocomplete="family-name" maxlength="60" required></label>
+            </div>
+            <div class="checkout__row" data-when="sign-up" data-phone-row>
+              <label class="checkout__field" data-when="sign-up">CPF<input name="document" inputmode="numeric" autocomplete="off" placeholder="000.000.000-00" required></label>
+              <label class="checkout__field">Celular com DDD<input name="phone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="(11) 99999-9999" required></label>
+            </div>
+
+            <div class="checkout__group" data-when="sign-up sign-in">
+              <label class="checkout__field">E-mail<input name="email" type="email" autocomplete="email" required></label>
+              <label class="checkout__field"><span data-password-label>Crie uma senha</span><input name="password" type="password" autocomplete="new-password" minlength="8" required></label>
+            </div>
+
+            <div class="checkout__methods" role="radiogroup" aria-label="Forma de pagamento" data-methods hidden>
+              <label><input type="radio" name="method" value="pix" checked><span>Pix</span></label>
+              <label><input type="radio" name="method" value="card"><span>Cartão</span></label>
+            </div>
+            <div class="checkout__group" data-card hidden>
+              <label class="checkout__field">Número do cartão<input name="cardNumber" inputmode="numeric" autocomplete="cc-number" placeholder="0000 0000 0000 0000"></label>
+              <label class="checkout__field">Nome impresso no cartão<input name="cardHolder" autocomplete="cc-name" maxlength="64"></label>
+              <div class="checkout__row">
+                <label class="checkout__field">Validade<input name="cardExpiry" inputmode="numeric" autocomplete="cc-exp" placeholder="MM/AA"></label>
+                <label class="checkout__field">CVV<input name="cardCvv" inputmode="numeric" autocomplete="cc-csc" placeholder="123"></label>
+              </div>
+              <p class="checkout__text" data-saved-address hidden></p>
+              <div class="checkout__group" data-address>
+                <label class="checkout__field">CEP do endereço de cobrança<input name="zipCode" inputmode="numeric" autocomplete="billing postal-code" placeholder="00000-000"></label>
+                <div class="checkout__group" data-address-rest hidden>
+                  <label class="checkout__field">Rua<input name="street" autocomplete="off" maxlength="256"></label>
+                  <div class="checkout__row">
+                    <label class="checkout__field">Número<input name="number" autocomplete="off" maxlength="32"></label>
+                    <label class="checkout__field">Complemento<input name="complement" autocomplete="off" maxlength="128" placeholder="Opcional"></label>
+                  </div>
+                  <label class="checkout__field">Bairro<input name="neighborhood" autocomplete="off" maxlength="128"></label>
+                  <div class="checkout__row checkout__row--city">
+                    <label class="checkout__field">Cidade<input name="city" autocomplete="off" maxlength="128"></label>
+                    <label class="checkout__field">UF<input name="state" autocomplete="off" maxlength="2"></label>
+                  </div>
+                </div>
+              </div>
+              <p class="checkout__hint">Pagamento à vista, processado pelo Pagar.me. Os dados do cartão não passam pelos nossos servidores.</p>
+            </div>
+
+            <label class="checkout__check"><input type="checkbox" name="showOnWall"><span>Quero aparecer no mural e autorizo o Nanazap a mostrar meu nome e minha foto neste site. O valor não aparece, e posso sair quando quiser.</span></label>
+            <label class="checkout__check" data-when="sign-up"><input type="checkbox" name="acceptedTerms" required><span>Concordo com os <a href="./termos.html" target="_blank" rel="noopener">Termos de Uso</a> e li a <a href="./privacidade.html" target="_blank" rel="noopener">Política de Privacidade</a>.</span></label>
+
+            <p class="checkout__error" role="alert" data-error hidden></p>
+            <button type="submit" class="checkout__primary" data-submit>Gerar Pix</button>
+            <button type="button" class="checkout__link" data-when="sign-up" data-mode="sign-in">Já tenho conta</button>
+            <button type="button" class="checkout__link" data-when="sign-in" data-mode="sign-up">Criar uma conta</button>
+          </form>
+
+          <div class="checkout__step checkout__step--center" data-step="pix" hidden>
+            <p class="checkout__amount" data-pix-amount></p>
+            <img class="checkout__qr" data-pix-image alt="QR Code Pix" width="220" height="220">
+            <p class="checkout__code" data-pix-code></p>
+            <button type="button" class="checkout__primary" data-copy>Copiar código Pix</button>
+            <p class="checkout__hint" role="status">Aguardando o pagamento. A confirmação aparece aqui.</p>
+            <button type="button" class="checkout__link" data-restart>Voltar e mudar o valor</button>
+          </div>
+
+          <div class="checkout__step checkout__step--center" data-step="card-pending" hidden role="status">
+            <p class="checkout__amount">Confirmando o pagamento…</p>
+            <p class="checkout__text">A operadora do cartão está analisando. A confirmação aparece aqui. Não pague de novo.</p>
+          </div>
+
+          <div class="checkout__step checkout__step--center" data-step="paid" hidden role="status">
+            <p class="checkout__amount" data-paid-title>Obrigado!</p>
+            <p class="checkout__text" data-paid-text></p>
+            <button type="button" class="checkout__primary" data-see-wall>Ver mural</button>
+            <button type="button" class="checkout__primary" data-back data-close>Voltar ao site</button>
+            <a class="checkout__link" data-open-app href="https://app.nanazap.com">Ir para o Nanazap</a>
+          </div>
+
+          <div class="checkout__step checkout__step--center" data-step="expired" hidden role="status">
+            <p class="checkout__amount">O código Pix expirou</p>
+            <p class="checkout__text">Nada foi cobrado. Gere um novo código para doar.</p>
+            <button type="button" class="checkout__primary" data-restart>Gerar novo código</button>
+          </div>
+        </dialog>
+
+        <dialog id="crop-dialog" class="checkout checkout--crop" aria-labelledby="crop-title">
+          <div class="checkout__step">
+            <h2 id="crop-title" class="checkout__title">Ajuste sua foto</h2>
+            <p class="checkout__text">Arraste para centralizar o rosto no círculo.</p>
+            <div class="crop__area" data-crop-area role="group" tabindex="0" aria-label="Posição da foto. Use as setas do teclado para mover."><img alt="" draggable="false"></div>
+            <label class="checkout__field">Aproximar<input class="crop__zoom" type="range" min="1" max="4" step="0.01" value="1"></label>
+            <button type="button" class="checkout__primary" data-crop-confirm>Usar foto</button>
+            <button type="button" class="checkout__link" data-crop-cancel>Cancelar</button>
+          </div>
+        </dialog>
+
         <!-- 7. CTA final (formulário de cadastro) -->
         <section class="section_cta-final">
           <div class="padding-global">
@@ -950,7 +1169,7 @@
                       </form>
                       <div class="text-align-center">
                         <p class="text-size-tiny">
-                          Crie sua conta e escolha entre Básico, Essencial e Pro.
+                          500 disparos grátis todo mês. Sem mensalidade.
                         </p>
                       </div>
                       <div class="form_message-success-wrapper w-form-done" style="display:none">
